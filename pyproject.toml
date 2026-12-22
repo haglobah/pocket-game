@@ -10,3 +10,7 @@ dependencies = [
     "python-rtmidi>=1.5.8",
     "pyxel>=2.7.7",
 ]
+
+[tool.uv]
+# arcade 3.3.3 (the newest) pins pillow ~=11.3, which has known vulnerabilities.
+override-dependencies = ["pillow>=13"]
